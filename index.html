@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ═══ Security Headers (meta-tag based) ═══ -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self';
+                 script-src 'self';
+                 style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com 'unsafe-inline';
+                 font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+                 img-src 'self' data:;
+                 connect-src 'self';
+                 frame-ancestors 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- ═══ Core Meta ═══ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A. Adithya Varshan | Aspiring SOC Analyst — Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of A. Adithya Varshan — Final-year B.Tech Cyber Security student aspiring to be a SOC Analyst. Skills in SIEM tools, Python, networking, and incident response.">
+  <meta name="author" content="A. Adithya Varshan">
+  <meta name="keywords" content="SOC Analyst, Cybersecurity, Portfolio, SIEM, Python, Networking, Security Operations">
+  <meta name="theme-color" content="#060a13">
+
+  <!-- ═══ Open Graph ═══ -->
+  <meta property="og:title" content="A. Adithya Varshan | Aspiring SOC Analyst">
+  <meta property="og:description" content="Cybersecurity student portfolio — threat monitoring, log analysis, incident response.">
+  <meta property="og:type" content="website">
+
+  <!-- ═══ Fonts ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ═══ Font Awesome Icons (CDN) ═══ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- ═══ Stylesheet ═══ -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Skip to main content (a11y) -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Primary navigation">
+    <div class="container">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="bracket">{</span>
+        AV
+        <span class="slash">/</span>
+        <span class="bracket">}</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       MAIN CONTENT
+       ════════════════════════════════════════════════════════ -->
+  <main id="main">
+
+    <!-- ──── HERO ──────────────────────────────────────────── -->
+    <section class="hero section" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <!-- Terminal-style greeting -->
+            <div class="hero-greeting">
+              <span>&gt; Hello, World! I'm</span>
+            </div>
+
+            <h1 class="hero-name">
+              A. Adithya<br>
+              <span class="name-highlight">Varshan</span>
+            </h1>
+
+            <!-- Terminal typing animation -->
+            <div class="hero-terminal" aria-label="Terminal animation">
+              <div class="terminal-body">
+                <div>
+                  <span class="terminal-prompt">root@portfolio:~$</span>
+                  <span class="terminal-command"> whoami</span>
+                </div>
+                <div>
+                  <span class="terminal-output" id="typingText"></span>
+                  <span class="typing-cursor" id="typingCursor"></span>
+                </div>
+              </div>
+            </div>
+
+            <p class="hero-tagline">
+              Final-year Cyber Security student passionate about threat monitoring,
+              log analysis &amp; incident response. Building a safer digital world, one alert at a time.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#contact" class="btn btn-primary" id="heroContactBtn">
+                <i class="fa-solid fa-shield-halved"></i>
+                Contact Me
+              </a>
+              <a href="#" class="btn btn-secondary" id="heroResumeBtn">
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Photo -->
+          <div class="hero-photo-wrapper">
+            <div class="hero-photo">
+              <!--
+                REPLACE: Swap "assets/profile.jpg" with your actual headshot.
+                Recommended size: 600×600px, square, high resolution.
+              -->
+              <img src="assets/profile.jpg"
+                   alt="Professional headshot of A. Adithya Varshan"
+                   width="300" height="300"
+                   loading="eager">
+            </div>
+            <!-- Floating badges -->
+            <span class="float-badge"><i class="fa-solid fa-shield-halved"></i>&nbsp; SOC Ready</span>
+            <span class="float-badge"><i class="fa-solid fa-terminal"></i>&nbsp; Python</span>
+            <span class="float-badge"><i class="fa-solid fa-lock"></i>&nbsp; SIEM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── ABOUT ─────────────────────────────────────────── -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-user-shield"></i> About Me</span>
+          <h2 class="section-title">Who <span class="highlight">Am I?</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal-left">
+            <!--
+              REPLACE: Same headshot as hero, or use a different professional photo.
+            -->
+            <img src="assets/profile.jpg"
+                 alt="A. Adithya Varshan — About photo"
+                 width="280" height="280"
+                 loading="lazy">
+          </div>
+
+          <div class="about-text reveal-right">
+            <p>
+              I'm a <strong>Final-year B.Tech Cyber Security</strong> student at
+              Dhanalakshmi Srinivasan University, Trichy, with hands-on exposure
+              to <strong>networking fundamentals</strong>, <strong>SIEM tools</strong>,
+              and scripting in <strong>Python</strong>.
+            </p>
+            <p>
+              I'm looking to join as a <strong>SOC Analyst</strong> to apply my skills
+              in threat monitoring, log analysis, and incident response within a
+              security operations environment. I believe in continuous learning and
+              staying ahead of emerging cyber threats.
+            </p>
+
+            <div class="about-details">
+              <div class="about-detail">
+                <i class="fa-solid fa-user"></i>
+                <div>
+                  <div class="label">Name</div>
+                  <div class="value">A. Adithya Varshan</div>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <div class="label">Location</div>
+                  <div class="value">Trichy, Tamil Nadu, India</div>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <div class="label">Email</div>
+                  <div class="value">adithyavarshanangamuthu@gmail.com</div>
+                </div>
+              </div>
+              <div class="about-detail">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <div class="label">Phone</div>
+                  <div class="value">+91 83338 86660</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── EDUCATION ─────────────────────────────────────── -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-graduation-cap"></i> Education</span>
+          <h2 class="section-title">Academic <span class="highlight">Background</span></h2>
+        </div>
+
+        <div class="education-card reveal">
+          <div class="education-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="education-degree">B.Tech, Cyber Security</h3>
+          <p class="education-school">
+            <i class="fa-solid fa-building-columns"></i>
+            Dhanalakshmi Srinivasan University
+          </p>
+          <div class="education-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Trichy, Tamil Nadu</span>
+            <span><i class="fa-solid fa-calendar"></i> Pursuing — Expected 2027</span>
+            <span><i class="fa-solid fa-circle-check"></i> Final Year</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── SKILLS ────────────────────────────────────────── -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-shield-halved"></i> Technical Skills</span>
+          <h2 class="section-title">My <span class="highlight">Arsenal</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: Networking -->
+          <div class="skill-card reveal">
+            <div class="skill-icon networking">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h3 class="skill-name">Networking Fundamentals</h3>
+            <p class="skill-desc">
+              Understanding of TCP/IP, DNS, DHCP, firewalls, VPNs, and network
+              traffic analysis for threat detection.
+            </p>
+            <span class="skill-tag networking">Networking</span>
+          </div>
+
+          <!-- Skill 2: SIEM -->
+          <div class="skill-card reveal" style="transition-delay: 0.1s;">
+            <div class="skill-icon siem">
+              <i class="fa-solid fa-radar"></i>
+            </div>
+            <h3 class="skill-name">SIEM Tools</h3>
+            <p class="skill-desc">
+              Hands-on experience with Security Information &amp; Event Management
+              platforms for real-time log analysis and alert correlation.
+            </p>
+            <span class="skill-tag siem">SIEM</span>
+          </div>
+
+          <!-- Skill 3: Python -->
+          <div class="skill-card reveal" style="transition-delay: 0.2s;">
+            <div class="skill-icon python">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h3 class="skill-name">Python Programming</h3>
+            <p class="skill-desc">
+              Scripting for automation, log parsing, vulnerability scanning tools,
+              and security-related data analysis.
+            </p>
+            <span class="skill-tag python">Python</span>
+          </div>
+
+          <!-- Skill 4: AI/Vibe Coding -->
+          <div class="skill-card reveal" style="transition-delay: 0.3s;">
+            <div class="skill-icon ai">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="skill-name">AI-assisted / Vibe Coding</h3>
+            <p class="skill-desc">
+              Leveraging AI tools and assistants for rapid prototyping,
+              code generation, and creative problem solving.
+            </p>
+            <span class="skill-tag ai">AI Coding</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── EXPERIENCE ────────────────────────────────────── -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-briefcase"></i> Experience</span>
+          <h2 class="section-title">Professional <span class="highlight">Journey</span></h2>
+        </div>
+
+        <div class="experience-card reveal">
+          <div class="experience-header">
+            <div>
+              <h3 class="experience-role">Cybersecurity Intern</h3>
+              <p class="experience-company">
+                <i class="fa-solid fa-building"></i>
+                Rashtriya Raksha University
+              </p>
+              <p class="experience-location">
+                <i class="fa-solid fa-location-dot"></i>
+                Puducherry, India
+              </p>
+            </div>
+            <span class="experience-badge">Internship</span>
+          </div>
+          <p class="experience-description">
+            Gained practical exposure to cybersecurity operations, security analysis,
+            and threat assessment methodologies in a structured academic-industry
+            environment at a national defence university.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── PROJECTS ──────────────────────────────────────── -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-code"></i> Projects</span>
+          <h2 class="section-title">What I've <span class="highlight">Built</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <div class="project-header">
+              <div class="project-icon">
+                <i class="fa-solid fa-phone-slash"></i>
+              </div>
+              <span class="project-type">Mini Project</span>
+            </div>
+            <h3 class="project-title">Scam Call Detection</h3>
+            <p class="project-desc">
+              Pre-Final Year Mini Project — Built a system to identify and flag
+              potential scam calls using detection techniques. Focuses on pattern
+              recognition and call metadata analysis to protect users from
+              fraudulent communications.
+            </p>
+            <div class="project-tags">
+              <span>Detection</span>
+              <span>Analysis</span>
+              <span>Security</span>
+              <span>Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ──── CONTACT ───────────────────────────────────────── -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label"><i class="fa-solid fa-satellite-dish"></i> Contact</span>
+          <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-list reveal-left">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <a href="mailto:adithyavarshanangamuthu@gmail.com" class="contact-item-value">
+                  adithyavarshanangamuthu@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <a href="tel:+918333886660" class="contact-item-value">
+                  +91 83338 86660
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">Trichy, Tamil Nadu, India</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="reveal-right">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group" id="nameGroup">
+                  <label for="contactName">Your Name</label>
+                  <input type="text" id="contactName" name="name"
+                         placeholder="John Doe" autocomplete="name"
+                         required minlength="2" maxlength="100"
+                         pattern="^[a-zA-Z\s.\-']+$">
+                  <span class="error-msg" id="nameError">Please enter a valid name (letters only).</span>
+                </div>
+                <div class="form-group" id="emailGroup">
+                  <label for="contactEmail">Your Email</label>
+                  <input type="email" id="contactEmail" name="email"
+                         placeholder="john@example.com" autocomplete="email"
+                         required maxlength="254">
+                  <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                </div>
+              </div>
+              <div class="form-group" id="subjectGroup">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject"
+                       placeholder="How can I help you?"
+                       required minlength="3" maxlength="200">
+                <span class="error-msg" id="subjectError">Please enter a subject (at least 3 characters).</span>
+              </div>
+              <div class="form-group" id="messageGroup">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message"
+                          placeholder="Tell me about your opportunity or question..."
+                          required minlength="10" maxlength="2000"></textarea>
+                <span class="error-msg" id="messageError">Message must be at least 10 characters.</span>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit" id="formSubmitBtn">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Message
+              </button>
+            </form>
+
+            <!-- Success state -->
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i>
+              <h3>Message Sent!</h3>
+              <p>Thank you for reaching out. I'll get back to you shortly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="bracket">{</span>
+          A. Adithya Varshan
+          <span class="slash">/</span>
+          <span class="bracket">}</span>
+        </div>
+
+        <!-- Social / Professional Links (edit hrefs with your actual profiles) -->
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/your-profile" target="_blank"
+             rel="noopener noreferrer" aria-label="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/your-username" target="_blank"
+             rel="noopener noreferrer" aria-label="GitHub Profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://twitter.com/your-handle" target="_blank"
+             rel="noopener noreferrer" aria-label="Twitter / X Profile">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="mailto:adithyavarshanangamuthu@gmail.com" aria-label="Send Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2026 A. Adithya Varshan. All rights reserved.
+        </p>
+        <div class="security-badge">
+          <i class="fa-solid fa-shield-halved"></i>
+          OWASP Front-End Best Practices
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ JavaScript (no inline scripts) ═══ -->
+  <script src="script.js"></script>
+</body>
+</html>
